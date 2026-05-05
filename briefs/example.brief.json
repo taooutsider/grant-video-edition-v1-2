@@ -1,0 +1,14 @@
+{
+  "id": "example",
+  "title": "TAO Outsider: First Cut",
+  "source": "/path/to/your-video.mp4",
+  "formats": ["vertical"],
+  "language": "pt",
+  "captionStyle": "emphasis",
+  "brand": "tao-outsider",
+  "hook": "A primeira frase precisa segurar a atencao.",
+  "cta": "Siga TAO Outsider para mais analises.",
+  "notes": "Substitua source pelo video real antes de rodar init.",
+  "startAtSeconds": 0,
+  "endAtSeconds": null
+}

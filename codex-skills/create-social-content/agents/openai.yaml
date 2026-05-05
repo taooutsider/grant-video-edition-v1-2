@@ -1,0 +1,4 @@
+interface:
+  display_name: "TaoSwap Content Engine"
+  short_description: "Orchestrates Bittensor analysis into TaoSwap X content"
+  default_prompt: "Use $create-social-content as the TaoSwap content engine: route through the right Bittensor market skills, verify data, then create a publish-ready X post."

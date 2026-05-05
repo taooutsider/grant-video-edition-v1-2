@@ -1,0 +1,29 @@
+{
+  "id": "x_portrait_safe",
+  "label": "X portrait safe",
+  "platform": "x",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "maxFps": 60,
+  "maxDurationSeconds": 140,
+  "maxFileSizeMb": 512,
+  "targetVideoBitrate": "5-8 Mbps",
+  "minVideoBitrate": 5000000,
+  "audioBitrate": "128 kbps",
+  "videoCodecs": [
+    "h264"
+  ],
+  "audioCodecs": [
+    "aac"
+  ],
+  "pixelFormats": [
+    "yuv420p"
+  ],
+  "scanTypes": [
+    "progressive"
+  ],
+  "captions": "burned",
+  "chapters": false,
+  "thumbnailVariants": []
+}

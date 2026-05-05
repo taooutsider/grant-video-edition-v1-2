@@ -1,0 +1,101 @@
+[
+  {
+    "id": "youtube_short_1080",
+    "label": "YouTube Short 1080",
+    "platform": "youtube",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "maxFps": 60,
+    "maxDurationSeconds": 180,
+    "maxFileSizeMb": null,
+    "targetVideoBitrate": "12-20 Mbps",
+    "minVideoBitrate": null,
+    "audioBitrate": "384 kbps stereo",
+    "videoCodecs": [
+      "h264"
+    ],
+    "audioCodecs": [
+      "aac",
+      "opus"
+    ],
+    "pixelFormats": [
+      "yuv420p"
+    ],
+    "scanTypes": [
+      "progressive"
+    ],
+    "captions": "burned_plus_srt",
+    "chapters": false,
+    "thumbnailVariants": []
+  },
+  {
+    "id": "youtube_long_1080",
+    "label": "YouTube long 1080",
+    "platform": "youtube",
+    "width": 1920,
+    "height": 1080,
+    "fps": "source",
+    "maxFps": 60,
+    "maxDurationSeconds": null,
+    "maxFileSizeMb": null,
+    "targetVideoBitrate": "12-20 Mbps",
+    "minVideoBitrate": null,
+    "audioBitrate": "384 kbps stereo",
+    "videoCodecs": [
+      "h264"
+    ],
+    "audioCodecs": [
+      "aac",
+      "opus"
+    ],
+    "pixelFormats": [
+      "yuv420p"
+    ],
+    "scanTypes": [
+      "progressive"
+    ],
+    "captions": "srt_sidecar",
+    "chapters": true,
+    "thumbnailVariants": [
+      "3840x2160",
+      "1280x720"
+    ]
+  },
+  {
+    "id": "youtube_long_4k_master",
+    "label": "YouTube long 4K master",
+    "platform": "youtube",
+    "width": 3840,
+    "height": 2160,
+    "fps": "source",
+    "maxFps": 60,
+    "maxDurationSeconds": null,
+    "maxFileSizeMb": null,
+    "targetVideoBitrate": "35-68 Mbps",
+    "minVideoBitrate": null,
+    "audioBitrate": "384 kbps stereo",
+    "videoCodecs": [
+      "h264",
+      "hevc",
+      "prores"
+    ],
+    "audioCodecs": [
+      "aac",
+      "opus"
+    ],
+    "pixelFormats": [
+      "yuv420p",
+      "yuv422p10le"
+    ],
+    "scanTypes": [
+      "progressive"
+    ],
+    "captions": "srt_sidecar",
+    "chapters": true,
+    "thumbnailVariants": [
+      "3840x2160",
+      "1280x720"
+    ]
+  }
+]

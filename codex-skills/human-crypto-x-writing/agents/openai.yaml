@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human Crypto X Writing"
+  short_description: "Removes AI tics from American crypto X copy"
+  default_prompt: "Use $human-crypto-x-writing to rewrite crypto X content into human American-English operator voice without AI language tics."

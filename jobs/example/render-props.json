@@ -1,0 +1,28 @@
+{
+  "jobId": "example",
+  "title": "Codex Video Studio",
+  "hook": "Do bruto ao corte final dentro do Codex.",
+  "cta": "Envie o proximo video e o briefing.",
+  "brand": "tao-outsider",
+  "captionStyle": "emphasis",
+  "videoSrc": "",
+  "captions": [
+    {
+      "text": "A gente transforma videos crus em cortes prontos para publicar.",
+      "startMs": 500,
+      "endMs": 3100,
+      "timestampMs": 500,
+      "confidence": null
+    },
+    {
+      "text": "Com capa, captions, layout, audio e render final.",
+      "startMs": 3400,
+      "endMs": 6200,
+      "timestampMs": 3400,
+      "confidence": null
+    }
+  ],
+  "durationSeconds": 8,
+  "startAtSeconds": 0,
+  "endAtSeconds": null
+}

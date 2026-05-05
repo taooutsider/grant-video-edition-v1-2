@@ -1,0 +1,32 @@
+node_modules
+dist
+.venv-video
+.DS_Store
+.env
+.env.*
+*.local
+*.log
+__pycache__/
+*.pyc
+
+# Ignore output media and imported job media.
+out
+
+# Generated jobs keep metadata, not heavy media.
+jobs/*/assets
+jobs/*/renders
+jobs/*/previews
+jobs/*/transcripts
+jobs/*/audio
+jobs/*/platforms/*/*.mp4
+jobs/*/platforms/*/*.mov
+jobs/sn74-*
+public/assets/sn74-*
+*.mp4
+*.mov
+*.MOV
+*.mp3
+*.ogg
+*.wav
+*.m4a
+*.aac

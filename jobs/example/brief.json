@@ -1,0 +1,14 @@
+{
+  "id": "example",
+  "title": "Codex Video Studio",
+  "source": "/path/to/your-video.mp4",
+  "formats": ["vertical"],
+  "language": "pt",
+  "captionStyle": "emphasis",
+  "brand": "tao-outsider",
+  "hook": "Do bruto ao corte final dentro do Codex.",
+  "cta": "Envie o proximo video e o briefing.",
+  "notes": "Job de demonstracao sem video real anexado.",
+  "startAtSeconds": 0,
+  "endAtSeconds": null
+}
