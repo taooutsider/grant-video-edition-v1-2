@@ -38,12 +38,20 @@ export const parseSrtCaptions = (srt: string): StudioCaption[] => {
         .join(" ")
         .replace(/\s+/g, " ")
         .trim();
+      const startMs = parseTimestamp(start);
+      const endMs = parseTimestamp(end);
+
+      if (endMs <= startMs) {
+        throw new Error(
+          `Invalid SRT range: end must be after start (${start} --> ${end})`,
+        );
+      }
 
       return {
         text,
-        startMs: parseTimestamp(start),
-        endMs: parseTimestamp(end),
-        timestampMs: parseTimestamp(start),
+        startMs,
+        endMs,
+        timestampMs: startMs,
         confidence: null,
       };
     });

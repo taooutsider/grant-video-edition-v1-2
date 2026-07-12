@@ -45,4 +45,16 @@ Two
     expect(pickActiveCaption(captions, 45, 30)?.text).toBe("Two");
     expect(pickActiveCaption(captions, 75, 30)).toBeNull();
   });
+
+  it.each([
+    "00:00:02,000 --> 00:00:01,000",
+    "00:00:01,000 --> 00:00:01,000",
+  ])("rejects a non-positive caption range: %s", (range) => {
+    expect(() =>
+      parseSrtCaptions(`1
+${range}
+Invalid range
+`),
+    ).toThrow("Invalid SRT range: end must be after start");
+  });
 });
